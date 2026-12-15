@@ -6,6 +6,19 @@ Landing page da Kauffhair, especialista em mechas personalizadas, penteados de e
 
 ![Topo da landing page da Kauffhair](docs/screenshot.png)
 
+## O pedido
+
+A Kauffhair queria uma landing page para mostrar o seu trabalho profissional, transmitir a feminilidade, o capricho e o cuidado que tem com cada cliente, divulgar os serviços e trazer agendamentos.
+
+Como o site responde a cada ponto:
+
+| Pedido | Como foi atendido |
+| --- | --- |
+| Mostrar o trabalho | Fotos reais de clientes em cada serviço e antes e depois nas mechas |
+| Feminilidade, capricho e cuidado | Identidade visual delicada e textos no tom do salão, apresentando cada profissional |
+| Divulgar os serviços | Uma seção por especialidade e perguntas frequentes |
+| Conseguir agendamentos | Botões que abrem o WhatsApp com uma mensagem pronta sobre o serviço escolhido |
+
 ## Como funciona
 
 - **Uma seção por especialidade:** mechas (com antes e depois), noivas, penteados, maquiagem, cortes, alisamentos, sobrancelhas e cílios e bronze, além de perguntas frequentes.
