@@ -32,6 +32,9 @@ export const loiros = [
 ]
 
 export const INSTAGRAM = 'https://www.instagram.com/kauffhair/'
+export const ENDERECO = 'PR-182 - Jardim Itália, Lindoeste - PR, 85826-000'
+// Ficha da Kauffhair no Google Maps
+export const MAPA = 'https://www.google.com/maps?cid=2084590216075015817'
 export const fora = { target: '_blank', rel: 'noopener' } as const
 
 export const menu = [
